@@ -126,7 +126,7 @@
     const hint = element("details", "hint");
     hint.append(element("summary", "", "힌트 보기"), element("p", "", mission.hint));
     card.append(
-      element("p", "eyebrow", mission.zone),
+      element("p", "eyebrow", mission.zoneLabel ?? mission.zone),
       element("h1", "", mission.title),
       photo(mission.image, mission.alt, "clue-photo"),
       element("p", "prompt", mission.prompt),

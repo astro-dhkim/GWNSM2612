@@ -38,7 +38,7 @@ test("3개 전시구역에 2개씩 배치하고 사진과 정답을 연결한다
   assert.ok(fs.statSync(path.join(__dirname, event.cover)).size > 0);
 });
 
-test("오답과 미션 건너뛰기를 거부하고 정답의 공백과 대소문자를 처리한다", () => {
+test("오답과 미션 건너뛰기를 거부하고 정답의 공백을 처리한다", () => {
   const game = createGame(event, memoryStorage());
   game.move(1);
   game.move(2);
@@ -47,8 +47,8 @@ test("오답과 미션 건너뛰기를 거부하고 정답의 공백과 대소�
   assert.equal(game.answer("오답"), false);
   assert.equal(game.answer("   "), false);
   assert.equal(game.count, 0);
-  assert.equal(game.answer("  ＳＮＯＷ ｆｌａｋｅ "), true);
-  assert.equal(game.answer("눈"), false);
+  assert.equal(game.answer("  복합 소화제 "), true);
+  assert.equal(game.answer("복합소화제"), false);
   assert.equal(game.count, 1);
 });
 

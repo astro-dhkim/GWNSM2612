@@ -13,52 +13,58 @@ globalThis.SANTA_EVENT = {
   cover: "./assets/santa-wide.jpg",
   missions: [
     {
-      id: "snow", signal: { name: "빨간", color: "#ff7379" }, zone: "자연의 무늬", title: "얼어붙은 별",
-      image: "./assets/snow.jpg", alt: "얼어붙은 결정의 확대 사진",
-      prompt: "차가운 공기에서 만들어진 이 결정의 이름은 무엇일까요?",
-      hint: "하늘에서 내려오고, 결정에는 보통 여섯 방향으로 가지가 뻗어요.",
-      answers: ["눈 결정", "눈송이", "눈꽃", "눈", "snowflake"],
-      note: "눈 결정의 육각 대칭은 얼음 속 물 분자의 배열에서 비롯돼요."
+      id: "snow", signal: { name: "빨간", color: "#ff7379" }, zone: "자연의 무늬",
+      zoneLabel: "첫 번째 수사 파일", title: "알록달록한 조각의 비밀",
+      image: "./assets/mission-01.jpg", alt: "주황색, 노란색, 회색, 파란색 모형 조각이 맞닿은 부분",
+      prompt: "알록달록한 조각들이 모인 전시물을 찾아보세요. 이 모형이 보여 주는 약의 이름은 무엇일까요?",
+      hint: "음식물을 분해하는 효소처럼, 소화를 돕는 여러 성분을 조각마다 다른 색으로 표시했어요.",
+      answers: ["복합소화제", "소화제", "복합소화제 구성요소 모식도"],
+      note: "이 전시물은 복합소화제에 들어가는 여러 성분과 각 성분의 역할을 색깔 조각으로 보여 줘요."
     },
     {
-      id: "hive", signal: { name: "주황색", color: "#ff9b5d" }, zone: "자연의 무늬", title: "여섯 변의 방",
-      image: "./assets/hive.jpg", alt: "육각형 방들이 이어진 부분의 확대 사진",
-      prompt: "곤충이 만든 이 구조물의 이름은 무엇일까요?",
-      hint: "꿀벌은 밀랍으로 방을 짓고, 그 안에 꿀을 저장해요.",
-      answers: ["벌집", "꿀벌집", "꿀벌의 집", "honeycomb"],
-      note: "육각형은 빈틈없이 평면을 채울 수 있어요."
+      id: "hive", signal: { name: "주황색", color: "#ff9b5d" }, zone: "자연의 무늬",
+      zoneLabel: "두 번째 수사 파일", title: "가운데 홈의 비밀",
+      image: "./assets/mission-02.jpg", alt: "가운데에 홈이 있는 밝은 베이지색 모형의 확대 사진",
+      prompt: "가운데에 홈이 있는 전시물 모형을 찾아보세요. 이 모형은 어떤 형태의 약을 보여 줄까요?",
+      hint: "가루나 물약과 달리, 한 알씩 입으로 먹을 수 있게 만든 형태예요.",
+      answers: ["알약", "정제"],
+      note: "알약은 일정한 양의 약을 한 알씩 먹기 편하게 만든 형태예요."
     },
     {
-      id: "amethyst", signal: { name: "노란", color: "#ffd659" }, zone: "지구의 기록", title: "보랏빛 봉우리",
-      image: "./assets/amethyst.jpg", alt: "보라색 광물 결정의 확대 사진",
-      prompt: "이 보라색 석영의 이름은 무엇일까요?",
-      hint: "한자 이름에서 첫 글자 ‘자’는 보라색을 뜻해요.",
-      answers: ["자수정", "아메시스트", "amethyst"],
-      note: "자수정은 석영의 한 종류예요."
+      id: "amethyst", signal: { name: "노란", color: "#ffd659" }, zone: "지구의 기록",
+      zoneLabel: "세 번째 수사 파일", title: "몸속 신호의 비밀",
+      image: "./assets/mission-03.jpg", alt: "연노란색 모형 조각 사이로 파란 부분이 드러난 확대 사진",
+      prompt: "사진 속 모형을 전시실에서 찾아보세요. 우리 몸에서 신호를 주고받는 이 세포의 이름은 무엇일까요?",
+      hint: "뜨거운 물에 손이 닿으면, ‘뜨겁다’는 신호를 척수와 뇌에 전하는 세포가 있어요.",
+      answers: ["뉴런", "신경세포", "뉴런의 구조", "neuron"],
+      note: "감각 뉴런은 자극을 척수와 뇌에 알리고, 운동 뉴런은 근육으로 신호를 보내요. 중간 뉴런은 그 사이에서 정보를 전달해요."
     },
     {
-      id: "fossil", signal: { name: "초록색", color: "#77e2a1" }, zone: "지구의 기록", title: "돌에 남은 소용돌이",
-      image: "./assets/fossil.jpg", alt: "돌에 남은 나선형 껍데기의 확대 사진",
-      prompt: "이 나선형 껍데기를 남긴 바다 생물의 이름은 무엇일까요?",
-      hint: "이미 멸종한 두족류로, 이름은 ‘암’으로 시작해요.",
-      answers: ["암모나이트", "암모나이트 화석", "ammonite"],
-      note: "암모나이트는 단단한 껍데기 속에 여러 개의 방이 있었어요."
+      id: "fossil", signal: { name: "초록색", color: "#77e2a1" }, zone: "지구의 기록",
+      zoneLabel: "네 번째 수사 파일", title: "염색체 끝의 비밀",
+      image: "./assets/mission-04.jpg", alt: "파란색 구슬과 막대, 꼬인 띠가 보이는 모형의 확대 사진",
+      prompt: "사진 속 모형을 전시실에서 찾아보세요. 염색체의 끝을 보호하는 부분을 무엇이라고 부를까요?",
+      hint: "신발 끈 끝의 마개처럼 염색체 끝을 보호해요. 많은 세포에서 분열이 반복되면 이 부분이 짧아져요.",
+      answers: ["텔로미어", "telomere", "telomeres"],
+      note: "텔로미어는 염색체 끝에 있는 반복 DNA로, 염색체의 끝을 보호하는 역할을 해요."
     },
     {
-      id: "iris", signal: { name: "파란", color: "#78caff" }, zone: "몸과 기술", title: "빛의 문지기",
-      image: "./assets/iris.jpg", alt: "중심의 원을 둘러싼 파란 조직의 확대 사진",
-      prompt: "눈에서 동공을 둘러싼 색깔 있는 부분은 무엇일까요?",
-      hint: "이 부분의 근육이 동공 크기를 바꿔 들어오는 빛의 양을 조절해요.",
-      answers: ["홍채", "iris"],
-      note: "눈의 색은 홍채에 있는 색소의 양과 분포 등에 따라 달라져요."
+      id: "iris", signal: { name: "파란", color: "#78caff" }, zone: "몸과 기술",
+      zoneLabel: "다섯 번째 수사 파일", title: "일상에 숨은 단서",
+      image: "./assets/mission-05.jpg", alt: "불판 위에 알록달록한 꼬치가 놓인 그림의 확대 사진",
+      prompt: "사진 속 꼬치 그림이 있는 전시를 찾아보세요. 이 전시에서 소개하는, 암을 일으킬 수 있는 물질을 무엇이라고 부를까요?",
+      hint: "‘암이 생긴다’는 뜻의 두 글자와 ‘물질’을 합쳐 만든 말이에요.",
+      answers: ["발암물질", "발암성 물질", "carcinogen"],
+      note: "이 전시는 담배 연기 속 일부 성분처럼 일상에서 접할 수 있는 발암물질을 소개해요."
     },
     {
-      id: "circuit", signal: { name: "보라색", color: "#c39aff" }, zone: "몸과 기술", title: "초록 도시의 길",
-      image: "./assets/circuit.jpg", alt: "초록 바탕의 금속 배선과 작은 부품 확대 사진",
-      prompt: "전자 부품을 붙이고 전기적으로 연결한 이 판은 무엇일까요?",
-      hint: "전자 장치 안에서 부품 사이를 잇는 길이 판에 새겨 있어요.",
-      answers: ["인쇄회로기판", "회로기판", "회로판", "기판", "PCB"],
-      note: "인쇄회로기판의 도전성 배선은 전자 부품을 연결해요."
+      id: "circuit", signal: { name: "보라색", color: "#c39aff" }, zone: "몸과 기술",
+      zoneLabel: "여섯 번째 수사 파일", title: "공기 흐름의 비밀",
+      image: "./assets/mission-06.jpg", alt: "타일 바닥 위에 놓인 흰색 병원 침대 모형의 확대 사진",
+      prompt: "사진 속 침대가 있는 전시 모형을 찾아보세요. 공기를 타고 감염이 퍼지는 것을 줄이기 위해 만든 이 병실의 이름은 무엇일까요?",
+      hint: "병실 안의 공기 압력이 복도보다 낮아서 공기가 복도에서 병실 안쪽으로 흘러요.",
+      answers: ["음압격리병실", "음압병실", "음압격리실", "negative pressure isolation room"],
+      note: "음압격리병실은 공기가 복도에서 병실 쪽으로 흐르게 해 병실 안의 공기가 복도로 퍼지는 것을 줄여요."
     }
   ]
 };
