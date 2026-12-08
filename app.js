@@ -92,7 +92,7 @@
   }
 
   function signalMessage(mission) {
-    return mission.signal.name + " 생명 신호를 찾았어요!";
+    return mission.signal.name + " 생명 신호를 찾았어요!\n";
   }
 
   function showSignal(index) {
@@ -201,7 +201,7 @@
       const label = element("label", "claim-check");
       label.append(checkbox, element("span", "", "물품 수령 확인"));
 
-      const confirm = button("직원확인", "primary", () => {
+      const confirm = button("확인", "primary", () => {
         if (!checkbox.checked) return;
         if (game.claim()) render(true);
         else updateStatus();
