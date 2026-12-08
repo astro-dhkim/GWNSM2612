@@ -212,7 +212,12 @@
       });
 
       const controls = element("div", "claim-controls");
-      const warning = element("p", "claim-warning", "체크박스는 직접 누르지 말고 안내데스크 선생님께 이 화면을 보여 주세요.");
+      const warning = element("p", "claim-warning");
+      warning.append(
+        "체크박스는 직접 누르지 말고",
+        element("br"),
+        "안내데스크 선생님께 이 화면을 보여 주세요."
+      );
       warning.id = "claim-warning";
       checkbox.setAttribute("aria-describedby", warning.id);
       controls.append(warning, label, confirm);
