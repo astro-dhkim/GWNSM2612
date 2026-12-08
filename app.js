@@ -82,6 +82,33 @@
     return card;
   }
 
+  function signalMessage(mission) {
+    return mission.signal.name + " 생명 신호를 찾았어요!";
+  }
+
+  function showSignal(index) {
+    const mission = event.missions[index];
+    const dialog = element("dialog", "signal-dialog");
+    const heading = element("h2", "", signalMessage(mission));
+    heading.id = "signal-title";
+    dialog.setAttribute("aria-labelledby", heading.id);
+    const light = element("div", "signal-light", "✦");
+    light.style.setProperty("--signal-color", mission.signal.color);
+    light.setAttribute("aria-hidden", "true");
+    const next = button(nextMissionLabel(index), "primary", () => {
+      dialog.close();
+      go(index + 3);
+    });
+    dialog.append(light, heading, next);
+    dialog.addEventListener("close", () => dialog.remove(), { once: true });
+    app.append(dialog);
+    dialog.showModal();
+  }
+
+  function nextMissionLabel(index) {
+    return index === total - 1 ? "수사 결과 보기" : "다음 문제";
+  }
+
   function missionScreen(index) {
     const mission = event.missions[index];
     const solved = index < game.count;
@@ -99,8 +126,8 @@
 
     if (solved) {
       const result = element("div", "success");
-      result.append(element("strong", "", "생명 신호를 되찾았어요!"), element("p", "", mission.note));
-      card.append(result, button(index === total - 1 ? "수사 결과 보기" : "다음 미션", "primary", () => go(index + 3)));
+      result.append(element("strong", "", signalMessage(mission)), element("p", "", mission.note));
+      card.append(result, button(nextMissionLabel(index), "primary", () => go(index + 3)));
     } else {
       const form = element("form", "answer-form");
       const label = element("label", "", "전시물 이름");
@@ -126,6 +153,7 @@
         if (game.answer(field.value)) {
           render();
           app.querySelector(".success strong")?.focus();
+          showSignal(index);
           return;
         }
         field.setAttribute("aria-invalid", "true");

@@ -92,3 +92,28 @@ button:not(:disabled):hover { filter: brightness(1.12); }
   .answer-row { flex-direction: column; }
   .mission-sidebar .quiet { padding-inline: .55rem; }
 }
+
+.signal-dialog {
+  width: min(24rem, calc(100% - 2rem));
+  max-height: calc(100% - 2rem);
+  padding: clamp(1.25rem, 5vw, 2rem);
+  border: 1px solid var(--border);
+  border-radius: 1.2rem;
+  background: var(--panel);
+  color: var(--ivory);
+  text-align: center;
+}
+.signal-dialog::backdrop { background: rgb(4 13 11 / 75%); }
+.signal-dialog h2 { margin: 0 0 1.25rem; word-break: keep-all; }
+.signal-light {
+  display: grid;
+  place-items: center;
+  width: 5.5rem;
+  aspect-ratio: 1;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  background: #10221e;
+  color: var(--signal-color);
+  font-size: 3.5rem;
+  text-shadow: 0 0 1rem currentColor;
+}
