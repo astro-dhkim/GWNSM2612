@@ -195,14 +195,17 @@
       });
 
       const controls = element("div", "claim-controls");
-      const warning = element("p", "claim-warning", "직원 확인용이에요. 체크박스는 직접 누르지 말고 안내데스크 직원에게 이 화면을 보여 주세요.");
+      const warning = element("p", "claim-warning", "체크박스는 직접 누르지 말고 안내데스크에 보여주세요.");
       warning.id = "claim-warning";
       checkbox.setAttribute("aria-describedby", warning.id);
       controls.append(warning, label, confirm);
-      card.append(
-        element("p", "lead gift-callout", "1층 안내데스크에서 미션 완료를 확인 받고 산타의 선물을 받아요!"),
-        controls
+      const giftCallout = element("p", "lead gift-callout");
+      giftCallout.append(
+        "1층 안내데스크에서 미션 완료를 확인 받고",
+        element("br"),
+        "산타의 선물을 받아요!"
       );
+      card.append(giftCallout, controls);
     }
     card.append(button("처음부터 다시 수사하기", "quiet restart", () => {
       game.restart();
