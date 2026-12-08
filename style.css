@@ -52,7 +52,6 @@ button:not(:disabled):hover { filter: brightness(1.12); }
 .quiet { background: transparent; color: var(--ivory); border-color: var(--border); }
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
 .mission-layout { display: grid; grid-template-columns: minmax(12rem, .34fr) minmax(0, 1fr); gap: 1.15rem; align-items: start; }
-.mission-sidebar { display: grid; gap: .75rem; }
 .progress-card { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: .4rem; padding: 1rem; }
 .progress-card h2 { font-size: .95rem; margin: 0; }
 .progress-card strong { font-size: .95rem; color: var(--gold); }
@@ -100,11 +99,9 @@ button:not(:disabled):hover { filter: brightness(1.12); }
   .wrap { width: calc(100% - 1.5rem); }
   .mission-layout { grid-template-columns: 1fr; }
   .mission-layout { gap: .75rem; }
-  .mission-sidebar { grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
 }
 @media (max-width: 380px) {
   .answer-row { flex-direction: column; }
-  .mission-sidebar .quiet { padding-inline: .55rem; }
 }
 
 .signal-dialog {

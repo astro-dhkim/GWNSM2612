@@ -181,9 +181,7 @@
       card.append(form);
     }
 
-    const sidebar = element("div", "mission-sidebar");
-    sidebar.append(progress(), button("이전 화면", "quiet", () => go(index + 1)));
-    layout.append(sidebar, card);
+    layout.append(progress(), card);
     return layout;
   }
 
