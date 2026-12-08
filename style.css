@@ -108,8 +108,20 @@ button:not(:disabled):hover { filter: brightness(1.12); }
 }
 
 .signal-dialog {
-  width: min(24rem, calc(100% - 2rem));
-  max-height: calc(100% - 2rem);
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 1rem;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+.signal-dialog[open] { display: grid; place-items: center; }
+.signal-panel {
+  width: min(24rem, 100%);
   padding: clamp(1.25rem, 5vw, 2rem);
   border: 1px solid var(--border);
   border-radius: 1.2rem;
@@ -118,7 +130,8 @@ button:not(:disabled):hover { filter: brightness(1.12); }
   text-align: center;
 }
 .signal-dialog::backdrop { background: rgb(4 13 11 / 75%); }
-.signal-dialog h2 { margin: 0 0 1.25rem; word-break: keep-all; }
+.signal-panel h2 { margin: 0 0 .75rem; word-break: keep-all; }
+.signal-dismiss-hint { margin: 0; color: var(--muted); word-break: keep-all; }
 .signal-light {
   display: grid;
   place-items: center;

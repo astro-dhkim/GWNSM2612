@@ -104,12 +104,23 @@
     const light = element("div", "signal-light", "✦");
     light.style.setProperty("--signal-color", mission.signal.color);
     light.setAttribute("aria-hidden", "true");
-    const next = button(nextMissionLabel(index), "primary", () => {
-      dialog.close();
-      go(index + 3);
+    const panel = element("div", "signal-panel");
+    const dismissHint = element("p", "signal-dismiss-hint", "화면을 터치하면 정답 해설을 볼 수 있어요.");
+    dismissHint.id = "signal-dismiss-hint";
+    dialog.setAttribute("aria-describedby", dismissHint.id);
+    panel.append(light, heading, dismissHint);
+    dialog.append(panel);
+    dialog.addEventListener("click", () => dialog.close());
+    dialog.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        dialog.close();
+      }
     });
-    dialog.append(light, heading, next);
-    dialog.addEventListener("close", () => dialog.remove(), { once: true });
+    dialog.addEventListener("close", () => {
+      dialog.remove();
+      app.querySelector(".success strong")?.focus();
+    }, { once: true });
     app.append(dialog);
     dialog.showModal();
   }
@@ -161,7 +172,6 @@
         e.preventDefault();
         if (game.answer(field.value)) {
           render();
-          app.querySelector(".success strong")?.focus();
           showSignal(index);
           return;
         }
