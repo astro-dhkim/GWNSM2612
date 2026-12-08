@@ -139,7 +139,7 @@
       card.append(result, button(nextMissionLabel(index), "primary", () => go(index + 3)));
     } else {
       const form = element("form", "answer-form");
-      const label = element("label", "", "전시물 이름");
+      const label = element("label", "", "답변");
       label.htmlFor = "answer";
       const field = element("input", "");
       field.id = "answer";
@@ -147,7 +147,7 @@
       field.required = true;
       field.autocomplete = "off";
       field.maxLength = 100;
-      field.placeholder = "찾은 전시물의 이름을 쓰세요";
+      field.placeholder = "이름을 써주세요";
       field.setAttribute("aria-describedby", "feedback");
       const submit = element("button", "primary", "정답 확인");
       submit.type = "submit";
