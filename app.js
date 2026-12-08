@@ -105,7 +105,7 @@
     light.style.setProperty("--signal-color", mission.signal.color);
     light.setAttribute("aria-hidden", "true");
     const panel = element("div", "signal-panel");
-    const dismissHint = element("p", "signal-dismiss-hint", "화면을 터치하면 정답 해설을 볼 수 있어요.");
+    const dismissHint = element("p", "signal-dismiss-hint");
     dismissHint.id = "signal-dismiss-hint";
     dialog.setAttribute("aria-describedby", dismissHint.id);
     panel.append(light, heading, dismissHint);
@@ -212,7 +212,7 @@
       });
 
       const controls = element("div", "claim-controls");
-      const warning = element("p", "claim-warning", "직원 확인용이에요. 체크박스는 직접 누르지 말고 안내데스크 직원에게 이 화면을 보여 주세요.");
+      const warning = element("p", "claim-warning", "체크박스는 직접 누르지 말고 안내데스크 선생님께 이 화면을 보여 주세요.");
       warning.id = "claim-warning";
       checkbox.setAttribute("aria-describedby", warning.id);
       controls.append(warning, label, confirm);
