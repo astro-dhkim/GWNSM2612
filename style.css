@@ -33,7 +33,7 @@ body { margin: 0; min-height: 100vh; color: var(--ivory); background: radial-gra
   text-align: center;
 }
 .hero-copy .eyebrow { margin: 0; }
-.hero-copy .lead { max-width: 38ch; margin: 0; line-height: 1.55; word-break: keep-all; }
+.hero-copy .lead { margin: 0; font-size: clamp(.875rem, 4vw, 1.05rem); line-height: 1.55; word-break: keep-all; white-space: pre-line; }
 .hero-copy .primary { margin-top: .35rem; min-width: 9rem; }
 h1, h2, p { margin-top: 0; overflow-wrap: anywhere; }
 h1 { font-size: clamp(2rem, 5vw, 3.5rem); letter-spacing: -.055em; line-height: 1.12; margin-bottom: 1.25rem; word-break: keep-all; }
