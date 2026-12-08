@@ -184,7 +184,7 @@
       const label = element("label", "claim-check");
       label.append(checkbox, element("span", "", "물품 수령 확인"));
 
-      const confirm = button("확인", "primary", () => {
+      const confirm = button("직원확인", "primary", () => {
         if (!checkbox.checked) return;
         if (game.claim()) render(true);
         else updateStatus();
@@ -195,9 +195,12 @@
       });
 
       const controls = element("div", "claim-controls");
-      controls.append(label, confirm);
+      const warning = element("p", "claim-warning", "직원 확인용이에요. 체크박스는 직접 누르지 말고 안내데스크 직원에게 이 화면을 보여 주세요.");
+      warning.id = "claim-warning";
+      checkbox.setAttribute("aria-describedby", warning.id);
+      controls.append(warning, label, confirm);
       card.append(
-        element("p", "lead", "1층 안내데스크에서 미션 완료를 확인받고 산타의 선물을 받아요!"),
+        element("p", "lead gift-callout", "1층 안내데스크에서 미션 완료를 확인 받고 산타의 선물을 받아요!"),
         controls
       );
     }
