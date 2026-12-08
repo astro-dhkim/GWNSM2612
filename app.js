@@ -119,7 +119,7 @@
     });
     dialog.addEventListener("close", () => {
       dialog.remove();
-      app.querySelector(".success strong")?.focus();
+      app.querySelector(".success p")?.focus();
     }, { once: true });
     app.append(dialog);
     dialog.showModal();
@@ -146,7 +146,7 @@
 
     if (solved) {
       const result = element("div", "success");
-      result.append(element("strong", "", signalMessage(mission)), element("p", "", mission.note));
+      result.append(element("p", "", mission.note), element("strong", "", signalMessage(mission)));
       card.append(result, button(nextMissionLabel(index), "primary", () => go(index + 3)));
     } else {
       const form = element("form", "answer-form");
@@ -246,7 +246,7 @@
     }
     app.append(screen === 0 ? intro() : screen === 1 ? story() :
       screen === total + 2 ? finish() : missionScreen(screen - 2));
-    const success = app.querySelector(".success strong");
+    const success = app.querySelector(".success p");
     if (success) success.tabIndex = -1;
     updateStatus();
     if (focus) {
