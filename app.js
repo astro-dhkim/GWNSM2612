@@ -42,8 +42,10 @@
     const count = element("strong", "", game.count + " / " + total);
     const marks = element("div", "signals");
     marks.setAttribute("aria-hidden", "true");
-    event.missions.forEach((_, index) => {
-      marks.append(element("span", index < game.count ? "lit" : "", "✦"));
+    event.missions.forEach((mission, index) => {
+      const mark = element("span", index < game.count ? "lit" : "", "✦");
+      mark.style.setProperty("--signal-color", mission.signal.color);
+      marks.append(mark);
     });
     const meter = element("progress", "sr-only");
     meter.max = total;

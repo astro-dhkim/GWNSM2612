@@ -58,7 +58,7 @@ button:not(:disabled):hover { filter: brightness(1.12); }
 .progress-card strong { font-size: .95rem; color: var(--gold); }
 .signals { grid-column: 1 / -1; display: flex; justify-content: space-between; gap: .2rem; }
 .signals span { color: #b2c2b5; font-size: clamp(1.05rem, 2.3vw, 1.65rem); }
-.signals .lit { color: var(--gold); text-shadow: 0 0 .7rem #ffc35f; }
+.signals .lit { color: var(--signal-color); text-shadow: 0 0 .7rem currentColor; }
 .clue-photo { display: block; width: 100%; aspect-ratio: 3 / 2; max-height: 28rem; object-fit: contain; background: #101c19; border-radius: .75rem; }
 .prompt { margin: 1.1rem 0 .75rem; }
 .hint { border: 1px solid var(--border); border-radius: .65rem; margin-bottom: 1rem; }
