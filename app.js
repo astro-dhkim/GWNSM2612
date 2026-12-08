@@ -1,6 +1,13 @@
 (() => {
   "use strict";
 
+  // iPhone Safari caps focus zoom but allows the user's pinch zoom.
+  const browser = navigator.userAgent;
+  if (/\biPhone\b/.test(browser) && /\bVersion\/[\d.]+.*\bSafari\//.test(browser)) {
+    const viewport = document.querySelector('meta[name="viewport"]');
+    if (viewport) viewport.content += ", maximum-scale=1";
+  }
+
   const event = globalThis.SANTA_EVENT;
   const storage = {
     getItem: (key) => globalThis.localStorage.getItem(key),
