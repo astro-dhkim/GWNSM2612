@@ -73,6 +73,7 @@ button:not(:disabled):hover { filter: brightness(1.12); }
 .feedback:empty { margin: 0; }
 .success { border-left: 3px solid var(--gold); padding: .55rem .85rem; margin-block: .8rem 1.1rem; }
 .success p { margin: 0 0 1lh; color: var(--muted); }
+.success p:focus { outline: none; }
 .finish { text-align: center; }
 .gift-callout {
   max-width: 36rem;
