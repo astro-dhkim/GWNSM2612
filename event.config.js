@@ -13,8 +13,8 @@ globalThis.SANTA_EVENT = {
   cover: "./assets/santa-wide.jpg",
   missions: [
     {
-      id: "snow", signal: { name: "빨간", color: "#ff7379" }, zone: "그 약 알고 먹나요",
-      zoneLabel: "첫 번째 수사 파일: 기획전시실", title: "알록달록한 조각의 비밀",
+      id: "snow", signal: { name: "빨간", color: "#ff7379" }, zone: "전시기획실",
+      zoneLabel: "첫 번째 수사 파일: 기획전시실", title: "약쏙약국",
       image: "./assets/mission-01.jpg", alt: "주황색, 노란색, 회색, 파란색 모형 조각이 맞닿은 부분",
       prompt: "알록달록한 조각들이 모여 만든 이 약의 이름은 무엇일까요?",
       hint: "소화를 돕는 여러 성분을 조각마다 다른 색으로 표시했어요.",
@@ -22,17 +22,17 @@ globalThis.SANTA_EVENT = {
       note: "복합소화제에는 여러 성분이 들어 있어 다양한 소화불량 증상을 완화하는 데 도움을 줘요!"
     },
     {
-      id: "hive", signal: { name: "주황색", color: "#ff9b5d" }, zone: "그 약 알고 먹나요",
-      zoneLabel: "두 번째 수사 파일: 기획전시실", title: "작은 한 알의 비밀",
-      image: "./assets/mission-02.jpg", alt: "가운데에 홈이 있는 밝은 베이지색 모형의 확대 사진",
-      prompt: "빵처럼 생긴 이 모형은 어떤 형태의 약을 보여 줄까요?",
-      hint: "가루나 물약과 달리, 한 알씩 입으로 먹을 수 있게 만든 형태예요.",
-      answers: ["알약"],
-      note: "알약은 일정한 양의 약을 한 알에 담아 먹기 편하게 만든 형태예요."
+      id: "hive", signal: { name: "주황색", color: "#ff9b5d" }, zone: "전시기획실",
+      zoneLabel: "두 번째 수사 파일: 기획전시실", title: "약쏙약국",
+      image: "./assets/mission-02.jpg", alt: "흰색 받침대에 놓인 종이 더미와 주황색 테두리가 있는 검은 물체의 확대 사진",
+      prompt: "의사가 환자에게 필요한 약의 종류, 용량, 복용법등을 기록한 문서는 무엇일까요?",
+      hint: "약을 받기 위해 약국에 가져가요",
+      answers: ["처방전", "prescription"],
+      note: "처방전에는 환자에게 필요한 약의 이름과 한 번에 먹는 양, 하루에 먹는 횟수, 며칠 동안 먹는지 등이 적혀 있어요. 약사는 이 내용을 바탕으로 약을 조제해요."
     },
     {
       id: "amethyst", signal: { name: "노란", color: "#ffd659" }, zone: "바이오코드",
-      zoneLabel: "세 번째 수사 파일: 1층 바이오코드 전시실", title: "몸속 신호의 비밀",
+      zoneLabel: "세 번째 수사 파일: 1층 바이오코드 전시실", title: "생각하는 세포",
       image: "./assets/mission-03.jpg", alt: "연노란색 모형 조각 사이로 파란 부분이 드러난 확대 사진",
       prompt: "우리 몸에서 신호를 주고받는 신경계의 기본단위 세포의 이름은 무엇일까요?",
       hint: "뜨거운 물에 손이 닿으면, ‘뜨겁다’는 신호를 척수와 뇌에 전하는 세포가 있어요.",
@@ -41,7 +41,7 @@ globalThis.SANTA_EVENT = {
     },
     {
       id: "fossil", signal: { name: "초록색", color: "#77e2a1" }, zone: "바이오코드",
-      zoneLabel: "네 번째 수사 파일: 1층 바이오코드 전시실", title: "염색체 끝의 비밀",
+      zoneLabel: "네 번째 수사 파일: 1층 바이오코드 전시실", title: "DNA에 담겨진 시간",
       image: "./assets/mission-04.jpg", alt: "파란색 구슬과 막대, 꼬인 띠가 보이는 모형의 확대 사진",
       prompt: "특정 DNA 염기서열이 반복되어있으며, 염색체의 끝을 보호하는 DNA 조각을 무엇이라고 부를까요?",
       hint: "신발 끈 끝의 마개처럼 염색체 끝을 보호해요. 많은 세포에서 분열이 반복되면 이 부분이 짧아져요.",
@@ -50,16 +50,16 @@ globalThis.SANTA_EVENT = {
     },
     {
       id: "iris", signal: { name: "파란", color: "#78caff" }, zone: "메디컬코드",
-      zoneLabel: "다섯 번째 수사 파일: 2층 메디컬코드 전시실", title: "일상에 숨은 위협",
-      image: "./assets/mission-05.jpg", alt: "불판 위에 알록달록한 꼬치가 놓인 그림의 확대 사진",
-      prompt: "그림이 소개하고 있는 발암물질의 종류는 무엇일까요?",
-      hint: "불에 무언가를 태우면 생기는 까만 가루에요.",
-      answers: ["그을음", "검댕", "그을음, 검댕", "그을음,검댕", "soot"],
-      note: "그을음과 검댕은 나무나 연료가 완전히 타지 않았을 때 생기며, 암을 유발할 수 있는 유해 성분이 포함되어 있어요!"
+      zoneLabel: "다섯 번째 수사 파일: 2층 메디컬코드 전시실", title: "인공장치의 종류",
+      image: "./assets/mission-05.jpg", alt: "둥근 세포 무리 옆에 시계가 있고, 화살표가 아래쪽의 주름진 노란 덩어리를 가리키는 그림",
+      prompt: "환자의 줄기세포를 활용해 장기와 유사한 입체 구조로 배양한 장기 유사체의 이름은 무엇일까요?",
+      hint: "우리 몸속의 ‘장기’를 뜻하는 영어 단어에 ‘~을 닮은’이라는 뜻을 더해 만들었어요. ",
+      answers: ["오가노이드", "organoid"],
+      note: "오가노이드는 실제 인체 장기의 구조와 기능을 모사하여 질병 모델링, 신약 개발, 재생의학 등 다양한 분야에서 활용돼요."
     },
     {
       id: "circuit", signal: { name: "보라색", color: "#c39aff" }, zone: "메디컬코드",
-      zoneLabel: "여섯 번째 수사 파일: 2층 메디컬코드 전시실", title: "공기 흐름의 비밀",
+      zoneLabel: "여섯 번째 수사 파일: 2층 메디컬코드 전시실", title: "전염의 발자국",
       image: "./assets/mission-06.jpg", alt: "타일 바닥 위에 놓인 흰색 병원 침대 모형의 확대 사진",
       prompt: "공기를 타고 감염이 퍼지는 것을 줄이기 위해 만든 이 병실의 이름은 무엇일까요?",
       hint: "병실 안의 공기 압력을 복도보다 낮게 유지하는 특수 병실이에요.",
