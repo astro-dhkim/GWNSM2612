@@ -197,7 +197,7 @@
       const checkbox = element("input");
       checkbox.type = "checkbox";
       const label = element("label", "claim-check");
-      label.append(checkbox, element("span", "", "물품 수령 확인"));
+      label.append(checkbox, element("span", "", "기념품 수령 확인"));
 
       const confirm = button("확인", "primary", () => {
         if (!checkbox.checked) return;
@@ -223,7 +223,7 @@
       giftCallout.append(
         "1층 안내데스크에서 미션 완료를 확인 받고",
         element("br"),
-        "산타의 선물을 받아요!"
+        "행운의 뽑기를 통해 산타의 선물을 받아요!"
       );
       card.append(giftCallout, controls);
     }
