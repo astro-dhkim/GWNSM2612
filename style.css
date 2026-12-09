@@ -68,6 +68,7 @@ button:not(:disabled):hover { filter: brightness(1.12); }
 /* Keep answer text large enough to avoid iOS focus zoom. */
 .answer-row input { font-size: 18px; font-size: max(18px, 1em); flex: 1; min-width: 0; border: 1px solid #8aa296; background: #0f211c; color: var(--ivory); padding: .7rem; }
 .answer-row input::placeholder { color: var(--muted); }
+.answer-row input:focus-visible { outline: 2px solid var(--muted); outline-offset: 2px; }
 .feedback { color: #ffbdb6; margin: .6rem 0 0; }
 .feedback:empty { margin: 0; }
 .success { border-left: 3px solid var(--gold); padding: .55rem .85rem; margin-block: .8rem 1.1rem; }
